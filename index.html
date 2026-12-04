@@ -1,0 +1,254 @@
+<title>Rajendran K, PhD</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one column CV. Header with name and a lattice motif (oxygen vacancy), then sections as label | content rows. */
+:root{
+  --bg:#F4F7F8; --surface:#FFFFFF; --fg:#13222B; --muted:#546772; --line:#D8E1E5;
+  --accent:#0A6C74; --accent-soft:#DCEEEF; --lattice:#C3CFD5;
+  --display:'Bricolage Grotesque','IBM Plex Sans',system-ui,sans-serif;
+  --body:'IBM Plex Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --mono:'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0D1418; --surface:#121C22; --fg:#E5EEF1; --muted:#90A4AF; --line:#23323B;
+  --accent:#4FC4CC; --accent-soft:#14323A; --lattice:#2B3C46; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0D1418; --surface:#121C22; --fg:#E5EEF1; --muted:#90A4AF; --line:#23323B;
+  --accent:#4FC4CC; --accent-soft:#14323A; --lattice:#2B3C46; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font:16px/1.6 var(--body);padding-block:0 4rem;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1040px;margin:0 auto}
+sub,sup{line-height:0}
+
+header.top{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:2rem;align-items:center;padding-block:3.5rem 2.5rem}
+.eyebrow{font:500 .78rem/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:0 0 1rem}
+h1{font:700 clamp(2.4rem,6.5vw,4rem)/1.02 var(--display);letter-spacing:-.02em;margin:0 0 .9rem;text-wrap:balance}
+h1 span{font-weight:500;color:var(--muted)}
+.role{font-size:1.1rem;margin:0;max-width:34rem}
+.role small{display:block;color:var(--muted);font-size:.95rem;margin-top:.2rem}
+.links{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.6rem 0 0;padding:0;list-style:none}
+.links a{display:inline-flex;align-items:center;gap:.5rem;padding:.5rem .9rem;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--fg);text-decoration:none;font-size:.92rem;font-weight:500}
+.links a:hover{border-color:var(--accent);color:var(--accent)}
+.links a.primary{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+.links a.primary:hover{color:var(--bg);filter:brightness(1.08)}
+.lattice{width:100%;height:auto;display:block}
+.lattice .atom{fill:var(--lattice)}
+.lattice .cu{fill:var(--accent)}
+.lattice .vac{fill:none;stroke:var(--accent);stroke-width:1.6;stroke-dasharray:3 3}
+
+.emails{display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;margin:1.2rem 0 0;font:400 .88rem var(--mono);color:var(--muted)}
+.emails span{display:inline-flex;align-items:center;gap:.4rem}
+.emails button{font:500 .72rem var(--mono);color:var(--accent);background:none;border:1px solid var(--line);border-radius:4px;padding:.1rem .45rem;cursor:pointer}
+.emails button:hover{border-color:var(--accent)}
+
+nav.jump{display:flex;flex-wrap:wrap;gap:.3rem 1.2rem;padding-block:.9rem;border-block:1px solid var(--line);font:500 .82rem var(--mono);letter-spacing:.04em}
+nav.jump a{color:var(--muted);text-decoration:none}
+nav.jump a:hover{color:var(--accent)}
+
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-block:2rem 0}
+.facts div{background:var(--surface);padding:1rem 1.1rem}
+.facts b{display:block;font:700 1.9rem/1 var(--display);color:var(--accent)}
+.facts span{font-size:.85rem;color:var(--muted)}
+
+section{display:grid;grid-template-columns:170px minmax(0,1fr);gap:1rem 2.5rem;padding-block:2.6rem;border-bottom:1px solid var(--line)}
+section>h2{font:500 .8rem/1.4 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:.35rem 0 0}
+.body{min-width:0}
+.body>p:first-child{margin-top:0}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;list-style:none;padding:0;margin:1.2rem 0 0}
+.chips li{font-size:.84rem;padding:.2rem .65rem;background:var(--accent-soft);color:var(--fg);border-radius:4px}
+
+.yr{display:grid;grid-template-columns:64px minmax(0,1fr);gap:.5rem 1rem;padding-block:1.1rem;border-top:1px solid var(--line)}
+.yr:first-child{border-top:0;padding-top:0}
+.yr h3{font:500 .95rem var(--mono);color:var(--accent);margin:.15rem 0 0}
+ol,ul.plain{list-style:none;padding:0;margin:0;display:grid;gap:1.1rem}
+.t{margin:0;font-weight:500;line-height:1.4}
+.a,.j{margin:.15rem 0 0;font-size:.9rem;color:var(--muted)}
+.a b{color:var(--fg);font-weight:600}
+.j i{color:var(--fg)}
+.doi{font:500 .72rem var(--mono);margin-left:.4rem;text-decoration:none;border:1px solid var(--line);border-radius:4px;padding:.05rem .4rem}
+.doi:hover{border-color:var(--accent)}
+.tag{display:inline-block;font:500 .72rem var(--mono);color:var(--accent);background:var(--accent-soft);border-radius:4px;padding:.05rem .45rem;margin-left:.3rem}
+h4{font:600 .95rem var(--body);margin:2rem 0 .8rem;color:var(--fg)}
+h4:first-child{margin-top:0}
+
+.tl{display:grid;gap:1.4rem}
+.tl>div{display:grid;grid-template-columns:150px minmax(0,1fr);gap:.3rem 1.2rem}
+.when{font:400 .84rem/1.6 var(--mono);color:var(--muted)}
+.tl p{margin:0}
+.tl .sub{font-size:.92rem;color:var(--muted)}
+ul.conf li{display:grid;grid-template-columns:90px minmax(0,1fr);gap:.3rem 1rem}
+dl.skills{display:grid;grid-template-columns:170px minmax(0,1fr);gap:.7rem 1.4rem;margin:0}
+dl.skills dt{font-weight:600;font-size:.92rem}
+dl.skills dd{margin:0;color:var(--muted);font-size:.92rem}
+footer{padding-top:1.6rem;font:400 .78rem var(--mono);color:var(--muted);display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem}
+
+@media (max-width:760px){
+  header.top{grid-template-columns:1fr;padding-block:2.5rem 1.5rem}
+  .lattice{max-width:170px;order:-1}
+  section{grid-template-columns:1fr;gap:.6rem;padding-block:2rem}
+  .tl>div,ul.conf li,dl.skills{grid-template-columns:1fr}
+  dl.skills dt{margin-top:.5rem}
+  .yr{grid-template-columns:1fr}
+}
+</style>
+
+<div class="wrap">
+<header class="top">
+  <div>
+    <p class="eyebrow">Heterogeneous catalysis</p>
+    <h1>Rajendran K<span>, PhD</span></h1>
+    <p class="role">Institute Postdoctoral Fellow, Department of Chemical Engineering
+      <small>Indian Institute of Technology Madras, Chennai, India</small></p>
+    <ul class="links">
+      <li><a class="primary" href="https://scholar.google.com/citations?user=UXBMBPoAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
+      <li><a href="https://www.linkedin.com/in/rajendran-k-b04084217/" target="_blank" rel="noopener">LinkedIn</a></li>
+      <li><a href="https://orcid.org/0000-0002-0330-0987" target="_blank" rel="noopener">ORCID</a></li>
+      <li><a href="https://www.scopus.com/authid/detail.uri?authorId=57225307570" target="_blank" rel="noopener">Scopus</a></li>
+    </ul>
+    <div class="emails">
+      <span><span id="e1">ch24r004@smail.iitm.ac.in</span><button type="button" data-copy="e1">Copy</button></span>
+      <span><span id="e2">rajchemist1042@gmail.com</span><button type="button" data-copy="e2">Copy</button></span>
+    </div>
+  </div>
+  <svg class="lattice" viewBox="0 0 226 226" role="img" aria-label="Oxide lattice with two oxygen vacancies shown as dashed rings"><circle class="atom" cx="22" cy="22" r="4"/><circle class="atom" cx="22" cy="48" r="4"/><circle class="atom" cx="22" cy="74" r="4"/><circle class="atom" cx="22" cy="100" r="4"/><circle class="atom" cx="22" cy="126" r="4"/><circle class="atom" cx="22" cy="152" r="4"/><circle class="atom" cx="22" cy="178" r="4"/><circle class="atom" cx="22" cy="204" r="4"/><circle class="atom" cx="48" cy="22" r="4"/><circle class="atom" cx="48" cy="48" r="4"/><circle class="atom" cx="48" cy="74" r="4"/><circle class="atom" cx="48" cy="100" r="4"/><circle class="atom" cx="48" cy="126" r="4"/><circle class="atom" cx="48" cy="152" r="4"/><circle class="atom" cx="48" cy="178" r="4"/><circle class="atom" cx="48" cy="204" r="4"/><circle class="atom" cx="74" cy="22" r="4"/><circle class="atom" cx="74" cy="48" r="4"/><circle class="atom" cx="74" cy="74" r="4"/><circle class="atom" cx="74" cy="100" r="4"/><circle class="cu" cx="74" cy="126" r="5"/><circle class="atom" cx="74" cy="152" r="4"/><circle class="atom" cx="74" cy="178" r="4"/><circle class="atom" cx="74" cy="204" r="4"/><circle class="atom" cx="100" cy="22" r="4"/><circle class="atom" cx="100" cy="48" r="4"/><circle class="atom" cx="100" cy="74" r="4"/><circle class="cu" cx="100" cy="100" r="5"/><circle class="vac" cx="100" cy="126" r="7.5"/><circle class="cu" cx="100" cy="152" r="5"/><circle class="atom" cx="100" cy="178" r="4"/><circle class="atom" cx="100" cy="204" r="4"/><circle class="atom" cx="126" cy="22" r="4"/><circle class="atom" cx="126" cy="48" r="4"/><circle class="cu" cx="126" cy="74" r="5"/><circle class="atom" cx="126" cy="100" r="4"/><circle class="cu" cx="126" cy="126" r="5"/><circle class="atom" cx="126" cy="152" r="4"/><circle class="atom" cx="126" cy="178" r="4"/><circle class="atom" cx="126" cy="204" r="4"/><circle class="atom" cx="152" cy="22" r="4"/><circle class="cu" cx="152" cy="48" r="5"/><circle class="vac" cx="152" cy="74" r="7.5"/><circle class="cu" cx="152" cy="100" r="5"/><circle class="atom" cx="152" cy="126" r="4"/><circle class="atom" cx="152" cy="152" r="4"/><circle class="atom" cx="152" cy="178" r="4"/><circle class="atom" cx="152" cy="204" r="4"/><circle class="atom" cx="178" cy="22" r="4"/><circle class="atom" cx="178" cy="48" r="4"/><circle class="cu" cx="178" cy="74" r="5"/><circle class="atom" cx="178" cy="100" r="4"/><circle class="atom" cx="178" cy="126" r="4"/><circle class="atom" cx="178" cy="152" r="4"/><circle class="atom" cx="178" cy="178" r="4"/><circle class="atom" cx="178" cy="204" r="4"/><circle class="atom" cx="204" cy="22" r="4"/><circle class="atom" cx="204" cy="48" r="4"/><circle class="atom" cx="204" cy="74" r="4"/><circle class="atom" cx="204" cy="100" r="4"/><circle class="atom" cx="204" cy="126" r="4"/><circle class="atom" cx="204" cy="152" r="4"/><circle class="atom" cx="204" cy="178" r="4"/><circle class="atom" cx="204" cy="204" r="4"/></svg>
+</header>
+
+<nav class="jump" aria-label="Sections">
+  <a href="#research">Research</a><a href="#publications">Publications</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#awards">Awards</a><a href="#talks">Talks</a><a href="#industry">Industry</a><a href="#skills">Skills</a>
+</nav>
+
+<div class="facts">
+  <div><b>10</b><span>journal articles</span></div>
+  <div><b>7</b><span>as first author</span></div>
+  <div><b>1</b><span>granted Indian patent</span></div>
+  <div><b>6</b><span>conference presentations</span></div>
+</div>
+
+<section id="research">
+  <h2>Research</h2>
+  <div class="body">
+    <p>I engineer reactive sites on the surface of oxide catalysts, in particular oxygen vacancies in copper oxide and copper-doped oxides, and use them for reduction and oxidation reactions.</p>
+    <p>My PhD at IIT Palakkad showed that oxygen vacancies give CuO an exceptional reactivity toward nitrogen-containing molecules (<i>Appl. Catal. B</i> 2021, 297, 120417), and that the reducibility of Cu<sup>2+</sup> in TiO<sub>2</sub> can act as a descriptor of catalytic efficiency in ethylene oxidation (<i>Catal. Sci. Technol.</i> 2023, 13, 2330, cover feature). I now work with Prof. Sagar Sourav at IIT Madras.</p>
+    <p>My methods cover the synthesis of metal oxides, supported metal nanoparticles, doped oxides and perovskites, characterised by XRD, XPS, TPD and TPR chemisorption, Raman, ATR-IR and DRIFT spectroscopy, and online and offline gas chromatography.</p>
+    <ul class="chips">
+      <li>Oxygen vacancies</li><li>Metal oxide catalysts</li><li>Nitroarene reduction</li><li>Ethylene oxidation</li><li>CO<sub>2</sub>-DRIFTS</li><li>Biomass to fuels</li>
+    </ul>
+  </div>
+</section>
+
+<section id="publications">
+  <h2>Publications</h2>
+  <div class="body">
+    <h4>Journal articles</h4>
+    <div class="yr"><h3>2026</h3><ol>
+<li><p class="t">Large conductance modulation from adsorption on a hydrated solid-supported percolative amine network</p><p class="a">Das, A.; Maheedhara, V.S.; <b>Rajendran, K.</b>; Sourav, S.; Krishnamurthy, C.V.; Jaiswal, M.; Kaisare, N.S.</p><p class="j"><i>Energy &amp; Fuels</i>, 2026, 40, 9445–9457 <a class="doi" href="https://doi.org/10.1021/acs.energyfuels.5c06191" target="_blank" rel="noopener">DOI</a></p></li>
+<li><p class="t">Catalytic conversion of biomass-derived 6-amyl-α-pyrone into sustainable aviation fuel range C10 hydrocarbon: Experimental and DFT insights</p><p class="a">Narayanan, A. K.; <b>Rajendran, K.</b>; Chandewar, P. R.; Shee, D.; Gupta, S.</p><p class="j"><i>Molecular Catalysis</i>, 2026, 603, 116260 <a class="doi" href="https://doi.org/10.1016/j.mcat.2026.116260" target="_blank" rel="noopener">DOI</a></p></li>
+</ol></div>
+<div class="yr"><h3>2024</h3><ol>
+<li><p class="t">Harnessing the oxygen-vacancies in metal oxides for nitroreduction</p><p class="a"><b>Rajendran, K.</b>; Jagadeesan, D.</p><p class="j"><i>ChemCatChem</i>, 2024, e202301647 <a class="doi" href="https://doi.org/10.1002/cctc.202301647" target="_blank" rel="noopener">DOI</a></p></li>
+</ol></div>
+<div class="yr"><h3>2023</h3><ol>
+<li><p class="t">Oxygen vacancy mediated reactivity of CaO/CuO composite for the synthesis of amino-N-heterocycles</p><p class="a"><b>Rajendran, K.</b>; Roshni, M.; Shee, S.; Rameshkumar, S.; Khan, T. S.; Gupta, S.; Haider, A.; Jagadeesan, D.</p><p class="j"><i>ChemCatChem</i>, 2023, e202301048 <a class="doi" href="https://doi.org/10.1002/cctc.202301048" target="_blank" rel="noopener">DOI</a></p></li>
+<li><p class="t">Oxygen vacancy-mediated reactivity: The curious case of reduction of nitroquinoline to aminoquinoline by CuO</p><p class="a"><b>Rajendran, K.</b>; Yadav, J.; Khan, T.S.; Haider, M.A.; Gupta, S.; Jagadeesan, D.</p><p class="j"><i>J. Phys. Chem. C</i>, 2023, 127, 8576–8584 <a class="doi" href="https://doi.org/10.1021/acs.jpcc.3c01374" target="_blank" rel="noopener">DOI</a></p></li>
+<li><p class="t">Oxidation of ethylene by Cu/TiO<sub>2</sub>: Reducibility of Cu<sup>2+</sup> in TiO<sub>2</sub> as a possible descriptor of catalytic efficiency</p><p class="a"><b>Rajendran, K.</b>; Sharma, M.; Jaison, A.; Ankitha, M.; Tiwari, A.D.; Vinod, C.P.; Jagadeesan, D.</p><p class="j"><i>Catal. Sci. Technol.</i>, 2023, 13, 2330–2339 <span class="tag">Cover feature</span><a class="doi" href="https://doi.org/10.1039/d2cy02170f" target="_blank" rel="noopener">DOI</a></p></li>
+<li><p class="t">Ru–W modified graphitic carbon nitride by a monomer complexation synthesis approach from a tailored polyoxometalate: towards electrochemical detection of hydrogen peroxide released by cells</p><p class="a">Shabana, N.; Arjun, A.M.; <b>Rajendran, K.</b>; Pathan, S.; Rasheed, P.A.</p><p class="j"><i>Anal. Methods</i>, 2023, 15, 587–595 <a class="doi" href="https://doi.org/10.1039/d2ay01763f" target="_blank" rel="noopener">DOI</a></p></li>
+</ol></div>
+<div class="yr"><h3>2022</h3><ol>
+<li><p class="t">CuO/CaO mediated synthesis of amino-1,8-naphthalimides from the nitro analogues</p><p class="a"><b>Rajendran, K.</b>; Shanmughan, A.; Nanjan, P.; Balaji, D.K.; Shanmugaraju, S.; Jagadeesan, D.</p><p class="j"><i>Results in Chem.</i>, 2022, 4, 100430 <a class="doi" href="https://doi.org/10.1016/j.rechem.2022.100430" target="_blank" rel="noopener">DOI</a></p></li>
+<li><p class="t">CuO/CaO as a solid reducing reagent for nitroarenes: combined effect of oxygen vacancies and surface basicity</p><p class="a"><b>Rajendran, K.</b>; Akash, S.; Roshni, M.; Pandurangan, N.; Jagadeesan, D.</p><p class="j"><i>Proc. Ind. Nat. Sci. Acad.</i>, 2022, 88, 369–378 <a class="doi" href="https://doi.org/10.1007/s43538-022-00095-0" target="_blank" rel="noopener">DOI</a></p></li>
+</ol></div>
+<div class="yr"><h3>2021</h3><ol>
+<li><p class="t">CuO as a reactive and reusable reagent for the hydrogenation of nitroarenes</p><p class="a"><b>Rajendran, K.</b>; Pandurangan, N.; Vinod, C.P.; Khan, T.S.; Gupta, S.; Haider, M.A.; Jagadeesan, D.</p><p class="j"><i>Appl. Catal. B</i>, 2021, 297, 120417 <a class="doi" href="https://doi.org/10.1016/j.apcatb.2021.120417" target="_blank" rel="noopener">DOI</a></p></li>
+</ol></div>
+    <h4>Submitted</h4>
+    <ul class="plain"><li><p class="t">Probing the combined presence of oxygen vacancy and basic sites using CO<sub>2</sub> DRIFTS</p>
+      <p class="a"><b>K. Rajendran</b>, A. K. Kandi, S. H. Khairun, J. J. Varghese, S. Sourav, D. Jagadeesan <span class="tag">Under review</span></p></li></ul>
+    <h4>Patent</h4>
+    <ul class="plain"><li><p class="t">The process of making amino-heterocycles from nitro-heterocycles using non-noble metal catalysts</p>
+      <p class="a">D. Jagadeesan, <b>K. Rajendran</b>. Indian Patent No. 471357, granted 21 November 2023</p></li></ul>
+    <p class="a" style="margin-top:1.6rem">Full and current list on <a href="https://scholar.google.com/citations?user=UXBMBPoAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>.</p>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <div class="body tl">
+    <div><span class="when">Nov 2024 – present</span><div><p><b>Institute Postdoctoral Fellow</b></p><p class="sub">Department of Chemical Engineering, IIT Madras. Mentor: Prof. Sagar Sourav</p></div></div>
+    <div><span class="when">Feb 2024 – Nov 2024</span><div><p><b>Postdoctoral researcher</b></p><p class="sub">Department of Chemistry, IIT Palakkad. Mentor: Prof. Dinesh Jagadeesan</p></div></div>
+    <div><span class="when">2022</span><div><p><b>Visiting research, IISc Bangalore</b></p><p class="sub">Synthesis and selective reduction of N-containing heterocycles with solid reagents. Advisor: Dr. A. T. Biju</p></div></div>
+    <div><span class="when">2018</span><div><p><b>Project work, Gandhigram Rural Institute</b></p><p class="sub">Host-guest complexation of pillar[5]arenes with imidazolium cations by NMR titration. Advisor: Dr. Arunachalam</p></div></div>
+  </div>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <div class="body tl">
+    <div><span class="when">2018 – 2023</span><div><p><b>Ph.D., IIT Palakkad</b></p><p class="sub">Awarded 5 July 2023. Supervisor: Prof. Dinesh Jagadeesan.<br>Thesis: Investigation of oxygen vacancy-mediated reactivity in copper oxide and copper-doped oxide in reduction and oxidation reactions</p></div></div>
+    <div><span class="when">2016 – 2018</span><div><p><b>M.Sc. Chemistry, Gandhigram Rural Institute</b></p><p class="sub">CGPA 8.63 / 10</p></div></div>
+    <div><span class="when">2013 – 2016</span><div><p><b>B.Sc. Chemistry, Sri Vasavi Arts and Science College</b></p><p class="sub">Bharathiar University. CGPA 8.35 / 10. University rank holder</p></div></div>
+  </div>
+</section>
+
+<section id="awards">
+  <h2>Awards and service</h2>
+  <div class="body tl">
+    <div><span class="when">2026</span><div><p><b>MSCA Seal of Excellence</b></p><p class="sub">Marie Sklodowska-Curie Actions, Horizon Europe, 2025 call (score 90.2)</p></div></div>
+    <div><span class="when">2021</span><div><p><b>RSC Advances Poster Prize</b></p><p class="sub">Royal Society of Chemistry, at the UK Catalysis Conference. Also affiliate member of the RSC</p></div></div>
+    <div><span class="when">2021</span><div><p><b>Research featured in IIT-TECH AMBIT magazine</b></p><p class="sub"><a href="https://fliphtml5.com/qlexj/gxqn" target="_blank" rel="noopener">Read the feature</a></p></div></div>
+    <div><span class="when">2020</span><div><p><b>Research Affairs Secretary, IIT Palakkad</b></p></div></div>
+    <div><span class="when">2014 – 2016</span><div><p><b>Best Outgoing, Best Outstanding and Best Student awards</b></p><p class="sub">Sri Vasavi College (2016, 2015, 2014)</p></div></div>
+    <div><span class="when">2009</span><div><p><b>INSPIRE Award, Young Scientist Student Programme</b></p><p class="sub">DST, India</p></div></div>
+  </div>
+</section>
+
+<section id="talks">
+  <h2>Conference presentations</h2>
+  <div class="body"><ul class="plain conf">
+    <li><span class="when">Aug 2025</span><div><p class="t">Probing the combined presence of oxygen vacancy and basic sites using CO<sub>2</sub>-DRIFTS</p><p class="a">10th Asia-Pacific Congress on Catalysis (APCAT-10), Suntec Convention Centre, Singapore </p></div></li>
+<li><span class="when">Jan 2023</span><div><p class="t">Oxidation of ethylene by Cu/TiO<sub>2</sub>: Reducibility of Cu<sup>2+</sup> in TiO<sub>2</sub> as a possible descriptor of catalytic efficiency</p><p class="a">ESSENCE symposium: Role of Science and Technology in India’s Journey to Net Zero Emissions, IIT Palakkad </p></div></li>
+<li><span class="when">Jul 2022</span><div><p class="t">Catalytic activity of Cu doped TiO<sub>2</sub> for thermal oxidation of ethylene</p><p class="a">9th Tokyo Conference on Advanced Catalytic Science and Technology, Fukuoka, Japan </p></div></li>
+<li><span class="when">May 2022</span><div><p class="t">Oxygen vacancy driven nitroquinoline reduction by non-stoichiometric CuO</p><p class="a">ChemCatCon 2.0: Mechanistic investigation on heterogeneous processes, IIT Gandhinagar </p></div></li>
+<li><span class="when">Nov 2021</span><div><p class="t">Highly reactive CuO/CaO solid reagent for rapid and selective reduction of nitro-N-heterocycles</p><p class="a">Catalysis Science and Technology 10th Anniversary Symposium, Royal Society of Chemistry (online) </p></div></li>
+<li><span class="when">Jan 2021</span><div><p class="t">Highly reactive CuO for the hydrogenation of nitroarenes by using hydrazine</p><p class="a">7th UK Catalysis Conference, Queen’s University Belfast (online) <span class=tag>Best presentation award</span></p></div></li>
+  </ul></div>
+</section>
+
+<section id="industry">
+  <h2>Industry projects</h2>
+  <div class="body tl">
+    <div><span class="when">Aug – Oct 2024</span><div><p><b>Insights into chemical and thermal properties of carbon samples</b></p><p class="sub">M/s. Suracsh Filters Pvt. Ltd. Microscopy, spectroscopy and thermal analysis of carbon samples, compared and interpreted. PI: Prof. D. Jagadeesan; Co-PIs: K. Rajendran, M. G. Harikrishnan, A. J. Mejo</p></div></div>
+    <div><span class="when">Aug – Oct 2024</span><div><p><b>Analysis of the surface composition of carbon samples</b></p><p class="sub">M/s. Suracsh Filters Pvt. Ltd. XPS to identify surface composition, metal ions and oxidation states. PI: Prof. D. Jagadeesan; Co-PI: K. Rajendran</p></div></div>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Technical skills</h2>
+  <div class="body"><dl class="skills">
+    <dt>Spectroscopy</dt><dd>Raman, DRIFTS, ATR-FTIR</dd>
+    <dt>Surface techniques</dt><dd>Physisorption, temperature-programmed reduction, oxidation and desorption (chemisorption), FESEM</dd>
+    <dt>Bulk techniques</dt><dd>Powder XRD and data interpretation, TGA</dd>
+    <dt>Data analysis</dt><dd>XPS, HR-TEM, EPR</dd>
+    <dt>Materials synthesis</dt><dd>Muffle and tubular furnace synthesis</dd>
+    <dt>Organic synthesis</dt><dd>Catalytic reactions and purification by separation techniques</dd>
+    <dt>Chromatography</dt><dd>GC, TLC, LC-MS, HPLC, solvent extraction and distillation</dd>
+  </dl></div>
+</section>
+
+<footer><span>Rajendran K, PhD. IIT Madras</span><span>Updated December 2026</span></footer>
+</div>
+
+<script>
+document.querySelectorAll('[data-copy]').forEach(function(b){
+  b.addEventListener('click',function(){
+    var el=document.getElementById(b.dataset.copy), t=el.textContent;
+    function sel(){var r=document.createRange();r.selectNodeContents(el);var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected'}
+    try{navigator.clipboard.writeText(t).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1500)},sel)}catch(e){sel()}
+  });
+});
+</script>
